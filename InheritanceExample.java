@@ -35,13 +35,13 @@ class Manager extends Employee {
 
 public class InheritanceExample {
     public static void main(String[] args) {
-        // Create a Manager object
+       
         Manager m1 = new Manager("Alice Johnson", 85000.0, "IT");
 
-        // Display all details
         m1.displayInfo();
     }
 }
 
     
+
 
