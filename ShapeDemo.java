@@ -1,14 +1,14 @@
 
     import java.util.Scanner;
 
-// Base class
+
 class Shape {
     void displayShape() {
         System.out.println("This is a shape.");
     }
 }
 
-// Subclass 1: Circle
+
 class Circle extends Shape {
     double radius;
 
@@ -22,7 +22,7 @@ class Circle extends Shape {
     }
 }
 
-// Subclass 2: Rectangle
+
 class Rectangle extends Shape {
     double length, width;
 
@@ -37,12 +37,11 @@ class Rectangle extends Shape {
     }
 }
 
-// Main class
 public class ShapeDemo {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // Input for Circle
+     
         System.out.print("Enter radius of the circle: ");
         double r = sc.nextDouble();
         Circle c = new Circle(r);
@@ -51,7 +50,7 @@ public class ShapeDemo {
 
         System.out.println();
 
-        // Input for Rectangle
+        
         System.out.print("Enter length of the rectangle: ");
         double l = sc.nextDouble();
         System.out.print("Enter width of the rectangle: ");
@@ -63,6 +62,7 @@ public class ShapeDemo {
         sc.close();
     }
 }
+
 
 
 
